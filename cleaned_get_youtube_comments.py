@@ -11,6 +11,10 @@ from pathlib import Path
 
 import pandas as pd
 
+# Support running this compatibility script directly from a source checkout.
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
+
 from youtube_sentiment.collector import collect_comments
 
 
