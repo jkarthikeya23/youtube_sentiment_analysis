@@ -53,6 +53,7 @@ Install dependencies:
 ```bash
 python -m pip install --upgrade pip
 pip install -r requirements.txt
+pip install -e .
 ```
 
 Copy `.env.example` to `.env` if you plan to collect comments from YouTube. Add your own YouTube Data API v3 key:
